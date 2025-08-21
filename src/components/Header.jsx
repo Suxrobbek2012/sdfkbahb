@@ -1,5 +1,4 @@
 import React from 'react'
-import logo from '../assets/logo (2).png'
 import apple from '../assets/aplle.png'   
 import play from '../assets/play.png'
 import gay from '../assets/note.png'
@@ -25,7 +24,6 @@ const Header = () => {
         <div className='container mx-auto'>
           <nav>
             <ul className='flex justify-between items-center bg-gray-800 text-white p-4'>
-              <li className='w-32'><img src={logo} alt="Logo" /></li>
               <li className='w-32'>
                 <input 
                   type="search" 
